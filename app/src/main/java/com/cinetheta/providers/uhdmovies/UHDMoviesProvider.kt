@@ -16,7 +16,7 @@ class UHDMoviesProvider(
     override val id: String = "uhdmovies"
 
     companion object {
-        const val DEFAULT_DOMAIN = "https://uhdmovies.my"
+        const val DEFAULT_DOMAIN = "https://uhdmovies.forum"
         const val MANIFEST_PATH = "providers/uhdmovies.json"
     }
 
